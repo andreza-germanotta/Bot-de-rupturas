@@ -1,0 +1,11 @@
+# Dependências Node.js
+node_modules/
+
+# Sessão e cache local do WhatsApp Web / Puppeteer
+.wwebjs_auth/
+.wwebjs_cache/
+
+# Credenciais e variáveis de ambiente
+.env
+*service-account*.json
+*credentials*.json
